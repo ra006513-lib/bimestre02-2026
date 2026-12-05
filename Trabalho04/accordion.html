@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Sísifo no Escorregador</title>
+
+        <link href="css/bootstrap.min.css" rel="stylesheet" />
+    </head>
+    <body class="bg-light">
+        <div class="container mt-4">
+
+            <div class="row tema-header text-white p-4 mb-4 rounded">
+                <div class="col-12 text-center">
+                    <h1 class="fw-bold">SÍSIFO NO ESCORREGADOR</h1>
+                    <p class="mb-0">A monotonia do dia a dia, a pedra de Camus e os pinguins do Bart.</p>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-4 mb-3">
+                    <div class="tema-card bg-white border rounded p-3 h-100">
+                        <h4 class="text-secondary">A rotina</h4>
+                        <p class="mb-0">Acordar, trabalhar, estudar, dormir, repetir. O ciclo que todo mundo conhece e que às vezes parece não ter sentido.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="tema-card bg-white border rounded p-3 h-100">
+                        <h4 class="text-danger">A pedra</h4>
+                        <p class="mb-0">Sísifo empurra uma pedra montanha acima para sempre. Para Camus, é aí que mora a pergunta mais importante da vida.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 mb-3">
+                    <div class="tema-card bg-white border rounded p-3 h-100">
+                        <h4 class="text-info">O escorregador</h4>
+                        <p class="mb-0">No meio do ciclo dos pinguins, existe um momento de deslizar no gelo. Talvez a resposta esteja nele.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="bg-white border rounded p-3 text-center">
+                        <h5>Empurre a pedra</h5>
+                        <div class="progress mb-3" role="progressbar" aria-label="Altura da pedra">
+                            <div id="barraPedra" class="progress-bar bg-secondary" style="width: 0%"></div>
+                        </div>
+                        <button id="btnEmpurrar" class="btn btn-dark">Empurrar</button>
+                        <p id="mensagemPedra" class="mt-3 mb-0 text-muted">Dias empurrando: 0</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h3 class="mb-0">Perguntas sobre a monotonia</h3>
+                    </div>
+
+                    <p id="statusLeitura" class="text-muted small">Você está lendo: pergunta 1</p>
+
+                    <div class="accordion" id="accordionSisifo">
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta1" aria-expanded="true" aria-controls="pergunta1">
+                                    1. Por que a rotina pesa tanto?
+                                </button>
+                            </h2>
+                            <div id="pergunta1" class="accordion-collapse collapse show" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    Quando os dias ficam iguais, o cérebro passa a funcionar no "piloto automático". O tempo
+                                    parece passar rápido e, ao mesmo tempo, vazio. Surge a sensação de que estamos apenas
+                                    cumprindo tarefas, sem viver de verdade. Essa sensação não é fraqueza: é a pergunta
+                                    "para que tudo isso?" batendo na porta.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta2" aria-expanded="false" aria-controls="pergunta2">
+                                    2. Quem foi Sísifo?
+                                </button>
+                            </h2>
+                            <div id="pergunta2" class="accordion-collapse collapse" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    Na mitologia grega, Sísifo enganou os deuses e foi punido com uma tarefa eterna: empurrar
+                                    uma pedra enorme até o topo de uma montanha. Sempre que chegava lá, a pedra rolava de volta,
+                                    e ele precisava recomeçar. É a imagem perfeita de um trabalho inútil e sem fim, muito
+                                    parecida com a rotina que às vezes sentimos.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta3" aria-expanded="false" aria-controls="pergunta3">
+                                    3. Por que Camus diz que devemos imaginar Sísifo feliz?
+                                </button>
+                            </h2>
+                            <div id="pergunta3" class="accordion-collapse collapse" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    No ensaio <em>O Mito de Sísifo</em> (1942), Albert Camus fala do <strong>absurdo</strong>:
+                                    o choque entre a nossa vontade de encontrar sentido e um mundo que não oferece sentido
+                                    pronto. Para Camus, Sísifo vence quando para de esperar que a pedra fique lá em cima.
+                                    Ele aceita o ciclo com lucidez e transforma a própria subida em algo seu. A luta em si
+                                    já basta. Por isso o ensaio termina com a frase famosa: "É preciso imaginar Sísifo feliz."
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta4" aria-expanded="false" aria-controls="pergunta4">
+                                    4. O que os pinguins mostraram ao Bart?
+                                </button>
+                            </h2>
+                            <div id="pergunta4" class="accordion-collapse collapse" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    No episódio "A Diversão que Bart Nunca Terá Outra Vez" (temporada 23, 2012), Bart observa
+                                    os pinguins na Antártida e conclui que a vida deles é só um ciclo repetido, com um único
+                                    momento de diversão no meio. A família lembra que, sim, a vida tem dor e trabalho, mas é
+                                    justamente por isso que os momentos bons importam. Homer empurra Bart no escorregador de
+                                    gelo, como os pinguins, e manda ele parar de pensar e se divertir.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta5" aria-expanded="false" aria-controls="pergunta5">
+                                    5. Como o final do episódio conversa com Camus?
+                                </button>
+                            </h2>
+                            <div id="pergunta5" class="accordion-collapse collapse" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    No fim, vemos Bart idoso numa cama de hospital, abraçando fotografias da família e dos
+                                    filhos, feliz por ter tido uma boa vida. Os pinguins são Sísifo: o ciclo não muda. Mas o
+                                    Bart velho prova o ponto de Camus: o sentido não estava em fugir da rotina, e sim no que
+                                    ele fez dentro dela. A pedra continuou rolando, e mesmo assim ele foi feliz.
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="accordion-item">
+                            <h2 class="accordion-header">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                    data-bs-target="#pergunta6" aria-expanded="false" aria-controls="pergunta6">
+                                    6. Então, como viver melhor a monotonia?
+                                </button>
+                            </h2>
+                            <div id="pergunta6" class="accordion-collapse collapse" data-bs-parent="#accordionSisifo">
+                                <div class="accordion-body">
+                                    Não dá para eliminar a rotina, mas dá para mudar a relação com ela: prestar atenção nos
+                                    pequenos "escorregadores" do dia (um café, uma conversa, uma música), registrar os bons
+                                    momentos como o Bart fez com as fotos, e parar de esperar que a vida só comece "quando a
+                                    pedra chegar lá em cima". A subida também é a vida.
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <script src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/script.js"></script>
+    </body>
+</html>
